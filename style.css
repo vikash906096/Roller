@@ -1,0 +1,61 @@
+body {
+  background-color: #f9416f;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  position: relative;
+}
+.roller {
+  position: absolute;
+  top: 80px;
+  left: 80px;
+  width: 120px;
+  height: 120px;
+  border: 5px solid #ccc;
+  border-top-color: blue;
+  border-radius: 50%;
+  animation: spit 1s linear infinite;
+}
+.ima {
+  width: 117px;
+  height: 117px;
+  position: relative;
+}
+.ima img {
+  position: absolute;
+  width: 120px;
+  height: 120px;
+  top: 85px;
+  left: 85px;
+  border-radius: 50%;
+}
+.sinper {
+  position: absolute;
+  top: 85px;
+  left: 60rem;
+  width: 80px;
+  height: 80px;
+  border: 10px solid #ccc;
+  border-top-color: red;
+  border-radius: 50%;
+  animation: spit 3s linear infinite;
+}
+.loller {
+  position: absolute;
+  top: 85px;
+  left: 30rem;
+  width: 127px;
+  height: 127px;
+  border: 1px solid #ccc;
+  border-top-color: #555;
+  border-radius: 50%;
+  animation: spit 2s linear infinite;
+}
+@keyframes spit {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
